@@ -36,7 +36,7 @@ Issueはリポジトリ毎に発行できるため、バグを報告するリポ
 もしかすると、すでに提案されている機能かもしれません。
   
 ### 機能追加の提案方法
-[機能テンプレート](https://github.com/tonboAkinori/work2/issues/new?template=----.md&labels=enhancement)に従って情報を記入してください.
+[機能テンプレート](https://github.com/rtcci/test/issues/new?assignees=&labels=enhancement&template=feature_request.md&title=)に従って情報を記入してください.
 
 ## 問い合わせ
 この節では、問い合わせについて記載します。
