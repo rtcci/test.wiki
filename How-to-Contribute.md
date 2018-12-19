@@ -22,7 +22,7 @@ Issueはリポジトリ毎に発行できるため、バグを報告するリポ
 
 - 共通のバグが報告されていないか確認する  
 報告しようとしているバグがすでに他のユーザーに報告されている可能性もあるので、  
-まだクローズされていない[Issue](https://github.com/rtcci/test/issues)に同様の報告がないか確認してください。
+まだクローズされていない[Issue](https://github.com/rtcci/test/labels/bug)に同様の報告がないか確認してください。
 
 ### バグの報告方法
 [バグ報告テンプレート](https://github.com/rtcci/test/issues/new?assignees=&labels=bug&template=bug_report.md&title=)に従って情報を記入してください 
