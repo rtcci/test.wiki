@@ -25,7 +25,7 @@ Issueはリポジトリ毎に発行できるため、バグを報告するリポ
 まだクローズされていない[Issue](https://github.com/tonboAkinori/NameToVelocity/issues)に同様の報告がないか確認してください。
 
 ### バグの報告方法
-[バグ報告テンプレート](https://github.com/tonboAkinori/work2/issues/new?template=----.md&labels=bug)に従って情報を記入してください 
+[バグ報告テンプレート](https://github.com/rtcci/test/issues/newassignees=&labels=bug&template=bug_report.md&title=)に従って情報を記入してください 
 下記はテンプレートの内容を抜粋したものです。
 
   
