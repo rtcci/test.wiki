@@ -75,4 +75,4 @@ Pull Requestを作成する場合は下記の項目に従ってください
   - 開発者は変更がマージできる状態になった後に、Pull Requestを作成すること
 
 ### Pull Request作成
-に従って情報を埋めてください.
+[Pull Requestのテンプレート](https://github.com/rtcci/test/blob/master/PULL_REQUEST_TEMPLATE.md)に従って情報を埋めてください.
