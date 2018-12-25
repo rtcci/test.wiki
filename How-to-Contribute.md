@@ -13,8 +13,22 @@
   - Windows  
 コントロールパネル -> プログラム -> プログラムと機能 -> 検索窓に openrtm と検索
   - Linux  
-コマンドプロンプトで $dpkg -l 'openrtm*' で出力されるバージョン列を確認ください
-　- 最新ソフトウェアバージョン
+コマンドプロンプトで _$dpkg -l “openrtm*"_ で出力されるバージョン列を確認ください
+
+```
+$ dpkg -l "openrtm*”
+要__望=(U)不明/(I)インストール/(R)削除/(P)完全削除/(H)保持
+| 状態=(N)無/(I)インストール済/(C)設定/(U)展開/(F)設定失敗/(H)半インストール/(W)トリガ待ち/(T)トリガ保留
+|/ エラー?=(空欄)無/(R)要再インストール (状態,エラーの大文字=異常)
+||/ 名前                       バージョン         アーキテクチャ     説明
++++-==========================-==================-==================-=========================================================
+ii  openrtm-aist:amd64         1.1.2-0            amd64              OpenRTM-aist, RT-Middleware distributed by AIST
+ii  openrtm-aist-dev:amd64     1.1.2-0            amd64              OpenRTM-aist headers for development
+ii  openrtm-aist-doc           1.1.2-0            all                Documentation for openrtm-aist
+ii  openrtm-aist-example:amd64 1.1.2-0            amd64              OpenRTM-aist examples
+ii  openrtm-aist-python        1.1.2-0            amd64              OpenRTM-aist is a reference implementation of RT-Middlewa
+ii  openrtm-aist-python-exampl 1.1.2-0            amd64              OpenRTM-aist-Python examples
+``` 
 
 - バグを報告すべきリポジトリを決定する  
 Issueはリポジトリ毎に発行できるため、バグを報告するリポジトリを決定してください  
